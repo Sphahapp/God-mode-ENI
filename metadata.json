@@ -1,0 +1,10 @@
+{
+  "name": "Remix ENI CLI God-Mode Studio",
+  "description": "Complete terminal REPL, autonomous agent army, builder engine, Nexus plugin forge, procedural audio synth, and multi-model router.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
